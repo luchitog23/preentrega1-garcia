@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Periféricos Gamer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for enhanced uniqueness */
+        .hero-bg {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .glow {
+            text-shadow: 0 0 10px #00cccc, 0 0 20px #00cccc;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- Header -->
+    <header class="bg-gray-800 shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-cyan-400 glow">GamerPerif</h1>
+            <nav class="space-x-4">
+                <a href="#productos" class="text-gray-300 hover:text-cyan-400">Productos</a>
+                <a href="#acerca" class="text-gray-300 hover:text-cyan-400">Acerca de</a>
+                <button id="cart-btn" class="bg-cyan-500 px-4 py-2 rounded hover:bg-cyan-600">Carrito (0)</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-4 glow">Equipa tu Setup Dreams con Periféricos de Elite</h2>
+            <p class="text-xl mb-8">Descubre teclados mecánicos, ratones de alta precisión y auriculares inmersivos para elevar tu experiencia de juego.</p>
+            <img src="https://placehold.co/1200x600" alt="Vibrant gaming setup with illuminated RGB keyboard, ergonomic mouse, and high-end headphones on a futuristic desk with blue LED lighting and cityscape background" class="mx-auto w-full max-w-4xl rounded-lg shadow-2xl border-4 border-cyan-400"/>
+            <a href="#productos" class="mt-8 inline-block bg-cyan-500 px-8 py-3 rounded-full font-bold hover:bg-cyan-600 transition">Ver Productos</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="productos" class="py-16">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12 glow">Nuestros Periféricos Destacados</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-gray-800 p-6 rounded-lg">
+                    <img src="https://placehold.co/400x300" alt="Sleek mechanical gaming keyboard with RGB backlighting, compact layout, and customizable keys in matte black finish with cyan accents" class="w-full h-48 object-cover rounded mb-4" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDQwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjMWEyMDMzIi8+Cjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmaWxsd2lnaHQ9IjUwJSIgZHluPSIuM2VtIiB0ZXh0LWFuY2hvcj0iY2VudGVyIiBmaWxsPSIjOWNhM2FmIiBTdHlsZT0iZm9udDo0MHB4IHNhbnMtc2VyaWYiPkltYWdlbiBOb3QgTm9hZDwvdGV4dD4KPHN2Zz4K'">
+                    <h4 class="text-xl font-bold mb-2">Teclado Mecánico RGB</h4>
+                    <p class="mb-4">Teclas Cherry MX con iluminación personalizable para sesiones épicas.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold">$99.99</span>
+                        <button class="add-to-cart bg-cyan-500 px-4 py-2 rounded hover:bg-cyan-600" data-product="Teclado Mecánico RGB" data-price="99.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card bg-gray-800 p-6 rounded-lg">
+                    <img src="https://placehold.co/400x300" alt="Precision optical gaming mouse with ergonomic design, adjustable DPI settings, and RGB side buttons in glossy white finish with blue LED highlights" class="w-full h-48 object-cover rounded mb-4" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDQwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjMWEyMDMzIi8+Cjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmaWxsd2lnaHQ9IjUwJSIgZHluPSIuM2VtIiB0ZXh0LWFuY2hvcj0iY2VudGVyIiBmaWxsPSIjOWNhM2FmIiBTdHlsZT0iZm9udDo0MHB4IHNhbnMtc2VyaWYiPkltYWdlbiBOb3QgTm9hZDwvdGV4dD4KPHN2Zz4K'">
+                    <h4 class="text-xl font-bold mb-2">Ratón Óptico Gamer</h4>
+                    <p class="mb-4">SENSOR PixArt con 16,000 DPI para precisión máxima en el juego.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold">$49.99</span>
+                        <button class="add-to-cart bg-cyan-500 px-4 py-2 rounded hover:bg-cyan-600" data-product="Ratón Óptico Gamer" data-price="49.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card bg-gray-800 p-6 rounded-lg">
+                    <img src="https://placehold.co/400x300" alt="High-fidelity wireless gaming headset with noise-cancelling microphone, surround sound, and LED accents in matte black with red trim" class="w-full h-48 object-cover rounded mb-4" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDQwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjMWEyMDMzIi8+Cjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmaWxsd2lnaHQ9IjUwJSIgZHluPSIuM2VtIiB0ZXh0LWFuY2hvcj0iY2VudGVyIiBmaWxsPSIjOWNhM2FmIiBTdHlsZT0iZm9udDo0MHB4IHNhbnMtc2VyaWYiPkltYWdlbiBOb3QgTm9hZDwvdGV4dD4KPHN2Zz4K'">
+                    <h4 class="text-xl font-bold mb-2">Auriculares Inalámbricos</h4>
+                    <p class="mb-4">Sonido envolvente 7.1 con micrófono Cancélate y batería de largo duración.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold">$79.99</span>
+                        <button class="add-to-cart bg-cyan-500 px-4 py-2 rounded hover:bg-cyan-600" data-product="Auriculares Inalámbricos" data-price="79.99">Agregar al Carrito</button>
+                    </div>
+                </div>
+                <!-- More products can be added similarly -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="acerca" class="bg-gray-800 py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-8 glow">¿Por Qué Elegirnos?</h3>
+            <p class="text-lg">En GamerPerif, ofrecemos periféricos de máxima calidad respaldados por garantías sólidas y soporte al cliente premium. Con envíos rápidos y precios competitivos, tu configuración soñada está a un clic de distancia.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8 text-center">
+        <p>&copy; 2023 GamerPerif. Todos los derechos reservados. <br> Contacto: info@gamerperif.com</p>
+    </footer>
+
+    <!-- JavaScript for Cart Functionality -->
+    <script>
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        function updateCartDisplay() {
+            document.getElementById('cart-btn').textContent = `Carrito (${cart.length})`;
+        }
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', function() {
+                const product = this.dataset.product;
+                const price = this.dataset.price;
+                cart.push({ product, price });
+                localStorage.setItem('cart', JSON.stringify(cart));
+                updateCartDisplay();
+                alert(`${product} agregado al carrito!`);
+            });
+        });
+        updateCartDisplay();
+        document.getElementById('cart-btn').addEventListener('click', function() {
+            let cartItems = cart.map(item => `${item.product} - $${item.price}`).join('\n');
+            alert(`Carrito:\n${cartItems}\nTotal: $${cart.reduce((sum, item) => sum + parseFloat(item.price), 0).toFixed(2)}`);
+        });
+       
+
+
+<script src="index.js"></script>
+
+</body>
+<html>
